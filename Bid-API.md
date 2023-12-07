@@ -1,5 +1,3 @@
-# Bid API
-
 Bid API allows you to manage bids in the auction system. Users can retrieve bids for a specific auction, get auctions by a specific bidder, and more.
 
 ## Endpoints
