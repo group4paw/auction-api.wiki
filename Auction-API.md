@@ -1,5 +1,3 @@
-## Auction API
-
 An auction is the way seller and buyers interact. Sellers will start an auction for a painting they made and buyers can bid to buy the painting they wish to have. Auctions are held in a limited amount of time.
 
 ### Endpoints
